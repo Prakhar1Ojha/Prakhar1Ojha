@@ -125,10 +125,10 @@ LeetCode solutions in multiple programming languages, featuring clean code, opti
 </td>
 <td width="50%">
 
-### [BlogSpace-Bootstrap](https://github.com/Prakhar1Ojha/BlogSpace-Bootstrap)
-Created using bootstrap.
+### [cpp-assignment](https://github.com/Prakhar1Ojha/cpp-assignment)
+No description provided yet.
 
-`HTML`
+`C++`
 
 </td>
 </tr>
@@ -232,7 +232,7 @@ Reach out at <b>pojh2737@gmail.com</b>
 <sub>Thanks for stopping by ✦</sub>
 <br/>
 <sub><!-- LAST_SYNCED:START -->
-Last auto-synced: 2026-11-30 18:28 UTC
+Last auto-synced: 2026-12-02 01:20 UTC
 <!-- LAST_SYNCED:END --></sub>
 
 </div>
