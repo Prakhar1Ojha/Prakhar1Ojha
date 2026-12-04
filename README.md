@@ -125,10 +125,10 @@ LeetCode solutions in multiple programming languages, featuring clean code, opti
 </td>
 <td width="50%">
 
-### [cpp-assignment](https://github.com/Prakhar1Ojha/cpp-assignment)
+### [js-session-1](https://github.com/Prakhar1Ojha/js-session-1)
 No description provided yet.
 
-`C++`
+`JavaScript`
 
 </td>
 </tr>
@@ -232,7 +232,7 @@ Reach out at <b>pojh2737@gmail.com</b>
 <sub>Thanks for stopping by ✦</sub>
 <br/>
 <sub><!-- LAST_SYNCED:START -->
-Last auto-synced: 2026-12-03 06:21 UTC
+Last auto-synced: 2026-12-04 14:22 UTC
 <!-- LAST_SYNCED:END --></sub>
 
 </div>
